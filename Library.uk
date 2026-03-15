@@ -1,0 +1,6 @@
+name        := "mosquitto"
+description := "An open source message broker that implements the MQTT protocol versions 5.0, 3.1.1 and 3.1."
+gitrepo     := "https://github.com/eclipse-mosquitto/mosquitto.git"
+homepage    := "https://mosquitto.org/"
+license     := "EPL-2.0 OR BSD-3-Clause"
+version     := 2.1.4 sha256:ca30b26ccd3041c0e11fc407fe4f2e62bc445e8d8dea94a083cc60c09bd5ea30 https://mosquitto.org/files/source/mosquitto-2.1.4.tar.gz
